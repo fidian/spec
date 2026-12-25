@@ -1,3 +1,5 @@
+> **Archived:** This repository is no longer maintained and has been archived. It is kept read-only for reference.
+
 The repository at https://github.com/mustache/spec is the formal standard for
 Mustache.  It defines both normal usage and edge-case behavior for libraries
 parsing the Mustache templating language (or a superset thereof).
